@@ -18,6 +18,22 @@ const details = [
   ['◷', 'Arrival time', 'Please arrive and be seated by 11:30 AM for a 12:00 PM start.'],
   ['⌂', 'Parking & security', 'Parking is available on-site. Please enter through the designated gate and avoid parking along the roadside. Security will be present to keep guests and vehicles safe.'],
 ];
+const program = [
+  ['11:30 AM', 'Guest Arrival'],
+  ['12:00 PM', 'Wedding Ceremony'],
+  ['1:15 PM', 'Cocktail Hour'],
+  ['3:00 PM', 'Guests Seated'],
+  ['3:10 PM', 'Grand Bridal Entrance'],
+  ['3:20 PM', 'Welcome & Blessing'],
+  ['3:35 PM', 'Family & Bridal Party Speeches'],
+  ['5:00 PM', 'Dinner'],
+  ['6:00 PM', 'First Dance & Ballroom Celebration'],
+  ['6:20 PM', 'Cake Cutting'],
+  ['6:35 PM', 'Wedding Games & Open Dance Floor'],
+  ['7:30 PM', 'Second Grand Entrance'],
+  ['7:50 PM', 'Final Entertainment & Closing Celebrations'],
+  ['8:30 PM', 'After-Party Begins'],
+];
 const swatches = ['#3b2418', '#5a3a28', '#7a4e36', '#9a6b4b', '#b88a5c', '#000000'];
 
 export default function Home() {
@@ -87,6 +103,21 @@ export default function Home() {
               <Reveal key={t} className="card" delay={n * 100}><div className="icon">{i}</div><h3>{t}</h3><p>{p}</p></Reveal>
             ))}
           </div>
+        </div>
+      </section>
+
+      <section id="program">
+        <div className="wrap">
+          <Reveal className="center">
+            <div className="eyebrow">Programme</div>
+            <h2>Our wedding day</h2>
+          </Reveal>
+          <ol className="timeline">
+            {program.map(([t, e], n) => (
+              <Reveal as="li" key={t} delay={Math.min(n, 6) * 60}><time>{t}</time><span>{e}</span></Reveal>
+            ))}
+          </ol>
+          <Reveal className="center"><p className="lead" style={{ marginTop: '2.5rem' }}>We look forward to celebrating love, family, culture and beautiful memories with you!</p></Reveal>
         </div>
       </section>
 
