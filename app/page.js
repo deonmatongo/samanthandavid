@@ -3,7 +3,6 @@ import Nav from '@/components/Nav';
 import Countdown from '@/components/Countdown';
 import Petals from '@/components/Petals';
 import Reveal from '@/components/Reveal';
-import Rsvp from '@/components/Rsvp';
 import Gift from '@/components/Gift';
 import Gallery from '@/components/Gallery';
 import AddToCalendar from '@/components/AddToCalendar';
@@ -64,7 +63,6 @@ export default function Home() {
             <p className="hero-date">Monday, 21 December 2026</p>
             <p className="hero-place">The Nest At Thirty · Harare, Zimbabwe</p>
             <Countdown />
-            <a className="cta solid" href="#rsvp">RSVP HERE</a>
           </div>
           <div className="photo-card">
             <img src="/hero.jpg" alt="Samantha and David holding hands beneath the trees" />
@@ -177,17 +175,6 @@ export default function Home() {
             <h2>Us, so far</h2>
           </Reveal>
           <Reveal><Gallery /></Reveal>
-        </div>
-      </section>
-
-      <section id="rsvp" className="rsvp center">
-        <div className="wrap">
-          <Reveal>
-            <div className="eyebrow">Kindly reply by 14 November 2026</div>
-            <h2>RSVP</h2>
-            <p className="lead">As we prepare for our celebration, we kindly ask that all responses are received by the deadline. Any outstanding RSVPs after this date will be taken as a confirmation that you are unable to attend.</p>
-          </Reveal>
-          <Rsvp />
         </div>
       </section>
 
